@@ -1,4 +1,4 @@
-Meeting 0
+# Meeting 0
 * Future meeting times (Tuesdays or Thursdays?)
 * Brainstorming app ideas
 * Deciding on an idea
