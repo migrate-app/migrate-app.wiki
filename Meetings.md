@@ -13,12 +13,13 @@
 
 ### Meeting 1
 #### 2016-09-22
-- [ ] Book meeting room for next week
+- [x] Book meeting room for next week
+- [x] Decide on the app we'll make
 - [ ] Decide on how we'll use SCRUM in development
 - [ ] Decide on our app's use cases
 - [ ] Decide on our app's "must haves" and "nice to haves"
 - [ ] Create a detailed list of requirements
 - [ ] Plan the app's software architecture
-- [ ] Assign some work to everyone
+- [ ] Assign development work to everyone
 - [ ] Decide on how we'll do our proposal presentation next week
 - [ ] Start devlogs for this week
