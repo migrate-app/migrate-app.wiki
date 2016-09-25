@@ -23,3 +23,17 @@
 - [ ] Assign development work to everyone
 - [ ] Decide on how we'll do our proposal presentation next week
 - [ ] Start devlogs for this week
+
+***
+
+### Meeting 2
+#### 2016-09-27
+- [ ] Book meeting room for next week
+- [ ] Decide on how we'll use SCRUM in development
+- [ ] Decide on our app's use cases
+- [ ] Decide on our app's "must haves" and "nice to haves"
+- [ ] Create a detailed list of requirements
+- [ ] Plan the app's software architecture
+- [ ] Assign development work to everyone
+- [ ] Decide on how we'll do our proposal presentation next week
+- [ ] Start devlogs for this week
