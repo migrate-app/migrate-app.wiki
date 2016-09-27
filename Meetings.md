@@ -28,14 +28,14 @@
 
 ### Meeting 2
 #### 2016-09-27
-- [ ] Book meeting room for next week
-- [ ] Discuss how we'll store our API secret keys
-- [ ] Start a devlog branch
-- [ ] Submit devlogs for week #1 (Sept. 19-25) via devlog branch
-- [ ] Decide on how we'll use SCRUM in development
-- [ ] Decide on our app's use cases
-- [ ] Decide on our app's "must haves" and "nice to haves"
-- [ ] Create a detailed list of requirements
+- [x] Book meeting room for next week
+- [x] Discuss how we'll store our API secret keys
+- [x] Submit devlogs for week #1 (Sept. 19-25)
+- [x] Decide on how we'll use SCRUM in development
+- [x] Decide on our app's use cases
+- [x] Create a detailed list of requirements
+- [x] Decide on our app's "must haves" and "nice to haves"
 - [ ] Plan the app's software architecture
+- [ ] Create UI mockups
 - [ ] Assign development work to everyone
-- [ ] Decide on how we'll do our proposal presentation next week
+- [x] Decide on how we'll do our proposal presentation next week
