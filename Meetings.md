@@ -37,5 +37,5 @@
 - [x] Decide on our app's "must haves" and "nice to haves"
 - [ ] Plan the app's software architecture
 - [x] Create UI mockups
-- [ ] Assign development work to everyone
+- [x] Assign development work to everyone
 - [x] Decide on how we'll do our proposal presentation next week
