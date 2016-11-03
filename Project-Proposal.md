@@ -36,6 +36,7 @@ occurring.
 - The user must be able to view directions from their current location to nodes displayed
 on a map by being redirected to the Google Maps app.
 - The app must be built for the Android mobile platform.
+
 #### Non­functional Requirements
 - Performance and Scalability: the app must be able to keep up with the demand of receiving/processing large amount of tweets over a live stream
     - If tweets are unable to be processed, then the application will not be able to provide information to the user
